@@ -1,0 +1,10 @@
+results/
+slurm_logs/
+*.npz
+!reference/*.npz
+*.pyc
+__pycache__/
+.joblib/
+.DS_Store
+.venv/
+setup/fetch_manifest.json

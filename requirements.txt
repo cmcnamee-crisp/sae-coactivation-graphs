@@ -1,0 +1,13 @@
+# Install torch FIRST, with the build that matches your hardware
+# (https://pytorch.org/get-started/locally/), then: pip install -r requirements.txt
+numpy>=1.24
+scipy>=1.10
+torch>=2.0
+transformers>=4.40
+sae-lens>=5.0
+datasets>=2.18
+joblib>=1.3
+networkx>=3.0         # Louvain + maximal cliques in graph_analysis/
+zstandard>=0.22       # REQUIRED: the Pile stream fails inside fsspec without it
+tqdm>=4.66
+# python-igraph       # optional: ~50x faster rewiring null in graph_stats.py
